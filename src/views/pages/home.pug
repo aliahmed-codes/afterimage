@@ -1,13 +1,38 @@
-include ../includes/navigation.pug
+canvas#stage.stage(aria-hidden="true")
 
-main.page-main
-  section.hero
-    h1 Home Page
-    p Welcome to the starter boilerplate.
-    ul
-      li Vite development server
-      li Sass styling support
-      li Pug template structure
-    #image-block
+header.top
+  a.top__brand(href="/") Afterimage
+  p.top__label(data-label) 01 — Opening
 
-include ../includes/footer.pug
+main
+  section.scene.scene--hero(data-scene="hero" data-label="01 — Opening")
+    h1.sr Afterimage
+    .scene__foot
+      p.note Everything that moves leaves a little of itself behind.
+      p.cue Scroll
+
+  section.scene.scene--drift(data-scene="drift" data-label="02 — Drift")
+    h2.sr Nothing leaves
+    .scene__foot
+      p.note Scroll faster and the trail stretches. Stop, and it gathers back.
+
+  section.scene.scene--arrival(data-scene="arrival" data-label="03 — Arrival")
+    h2.sr Memory
+    .scene__foot
+      p.note Six letters, six routes. Each one keeps the road it took.
+
+  section.scene.scene--frames(data-scene="frames" data-label="04 — Frames")
+    h2.sr Photographs
+    .scene__foot
+      p.note Photographs by Rodrigo Butta, Matt Moloney, Travis Nesbitt, Eric Seneca Kim and Rafiz Fera.
+
+  section.scene.scene--write(data-scene="write" data-label="05 — Yours")
+    h2.sr Write your own trail
+    .scene__foot
+      p.note Type a word, then drag it around.
+      label.field
+        span.sr Your word
+        input(type="text" value="YOURS" maxlength="10" autocomplete="off" spellcheck="false")
+
+.progress
+  i(data-bar)
